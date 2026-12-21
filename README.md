@@ -1,1 +1,52 @@
-# Mobile-Robotics-Showcase
+# Mobile Robotics Showcase
+
+A visual showcase of CSC477 Mobile Robotics projects at the **University of Toronto Mississauga**, spanning reactive navigation, mapping, state estimation, and motion planning. This repository contains demonstration videos and plots only; no course or assignment source code is included.
+
+**Tech Stack:** Python · ROS · Gazebo · RViz · 2D LiDAR · PID · LQR · A* · Dijkstra · RRT · Kalman Filtering
+
+## Wall Following
+
+LiDAR-based wall following with PID control, demonstrated in one-sided and two-sided wall environments.
+
+| One-sided walls | Two-sided walls |
+| :---: | :---: |
+| [▶ Watch demo](assets/wall_following/walls_one_sided.mp4) | [▶ Watch demo](assets/wall_following/walls_two_sided.mp4) |
+
+<video src="assets/wall_following/walls_one_sided.mp4" controls preload="metadata" width="480" aria-label="One-sided wall-following demo"></video>
+<video src="assets/wall_following/walls_two_sided.mp4" controls preload="metadata" width="480" aria-label="Two-sided wall-following demo"></video>
+
+## Occupancy Grid Mapping
+
+Five occupancy grid map visualizations, showing free space, obstacles, and unexplored regions from robot sensor observations.
+
+| Map 0 | Map 1 | Map 2 | Map 3 | Map 4 |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Occupancy map 0](assets/mapping/map_0_mehtab_cheema.png) | ![Occupancy map 1](assets/mapping/map_1_mehtab_cheema.png) | ![Occupancy map 2](assets/mapping/map_2_mehtab_cheema.png) | ![Occupancy map 3](assets/mapping/map_3_mehtab_cheema.png) | ![Occupancy map 4](assets/mapping/map_4_mehtab_cheema.png) |
+
+<video src="assets/mapping/mapping_demo.mp4" controls preload="metadata" width="960" aria-label="Occupancy grid mapping demo"></video>
+
+[▶ Watch the mapping demo](assets/mapping/mapping_demo.mp4) · Full-length recording, compressed for the showcase.
+
+## Localization & Kalman Filtering
+
+Visualizations of position and velocity estimation, ballistic trajectory filtering, and robot localization.
+
+| Position & velocity — view 1 | Position & velocity — view 2 | Position & velocity — view 3 |
+| :---: | :---: | :---: |
+| ![Position and velocity Kalman filter view 1](assets/estimation/2d_position_velocity_kf_image1.png) | ![Position and velocity Kalman filter view 2](assets/estimation/2d_position_velocity_kf_image2.png) | ![Position and velocity Kalman filter view 3](assets/estimation/2d_position_velocity_kf_image3.png) |
+
+| Ballistic trajectory | Localization |
+| :---: | :---: |
+| ![Ballistic trajectory Kalman filtering](assets/estimation/4d_ballistic_trajectory_images.png) | ![Robot localization visualization](assets/estimation/localization_image.png) |
+
+## Path Planning & LQR Control
+
+A* paths, Dijkstra search visualizations, and RRT results across three scenarios, followed by LQR control of a double integrator in the xy plane.
+
+| Scenario | A* | Dijkstra | RRT |
+| :---: | :---: | :---: | :---: |
+| 0 | ![A-star result 0](assets/planning_control/astar_result_0_mehtab_cheema.png) | ![Dijkstra visited nodes 0](assets/planning_control/dijkstra_visited_0_mehtab_cheema.png) | ![RRT result 0](assets/planning_control/rrt_result_0_mehtab_cheema.png) |
+| 1 | ![A-star result 1](assets/planning_control/astar_result_1_mehtab_cheema.png) | ![Dijkstra visited nodes 1](assets/planning_control/dijkstra_visited_1_mehtab_cheema.png) | ![RRT result 1](assets/planning_control/rrt_result_1_mehtab_cheema.png) |
+| 2 | ![A-star result 2](assets/planning_control/astar_result_2_mehtab_cheema.png) | ![Dijkstra visited nodes 2](assets/planning_control/dijkstra_visited_2_mehtab_cheema.png) | ![RRT result 2](assets/planning_control/rrt_result_2_mehtab_cheema.png) |
+
+![LQR double-integrator xy control](assets/planning_control/lqr_double_integrator_xy_mehtab_cheema.png)
