@@ -8,9 +8,9 @@ A visual showcase of CSC477 Mobile Robotics projects at the **University of Toro
 
 LiDAR-based wall following with PID control, demonstrated in one-sided and two-sided wall environments.
 
-[![Watch the wall-following demo on YouTube](https://img.youtube.com/vi/NEdtU0rBxX0/hqdefault.jpg)](https://youtu.be/NEdtU0rBxX0)
+![Looping preview of one-sided and two-sided wall following](assets/wall_following/wall_following_preview.gif)
 
-[▶ Watch the wall-following demo on YouTube](https://youtu.be/NEdtU0rBxX0) · One-sided and two-sided environments, shown at 4× speed.
+[▶ Watch the full wall-following video on YouTube](https://youtu.be/NEdtU0rBxX0) · One-sided and two-sided environments, shown at 4× speed.
 
 ## Occupancy Grid Mapping
 
@@ -20,9 +20,9 @@ Five occupancy grid map visualizations, showing free space, obstacles, and unexp
 | :---: | :---: | :---: | :---: | :---: |
 | ![Occupancy map 0](assets/mapping/map_0_mehtab_cheema.png) | ![Occupancy map 1](assets/mapping/map_1_mehtab_cheema.png) | ![Occupancy map 2](assets/mapping/map_2_mehtab_cheema.png) | ![Occupancy map 3](assets/mapping/map_3_mehtab_cheema.png) | ![Occupancy map 4](assets/mapping/map_4_mehtab_cheema.png) |
 
-[![Watch the occupancy grid mapping demo on YouTube](https://img.youtube.com/vi/64k_xQd-L_8/hqdefault.jpg)](https://youtu.be/64k_xQd-L_8)
+![Accelerated looping preview of occupancy grid mapping in RViz](assets/mapping/mapping_preview.gif)
 
-[▶ Watch the mapping demo on YouTube](https://youtu.be/64k_xQd-L_8) · Map construction visualized in RViz, shown at 4× speed.
+[▶ Watch the full mapping video on YouTube](https://youtu.be/64k_xQd-L_8) · Full demo shown at 4× speed; the GIF preview is accelerated further.
 
 ## Localization & Kalman Filtering
 
