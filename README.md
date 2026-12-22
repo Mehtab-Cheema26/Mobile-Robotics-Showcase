@@ -14,10 +14,13 @@ LiDAR-based wall following with PID control, demonstrated in one-sided and two-s
 
 ## Occupancy Grid Mapping
 
-Five occupancy grid map visualizations, showing free space, obstacles, and unexplored regions from robot sensor observations.
+**Effect of odometry noise on occupancy grid mapping.** Increasing heading and position uncertainty distorts reconstructed walls and reduces map clarity. The maps show free space, obstacles, and unexplored regions from robot sensor observations.
+
+Map 0 is the noise-free odometry baseline. Below, σ denotes the standard deviation of the added noise.
 
 | Map 0 | Map 1 | Map 2 | Map 3 | Map 4 |
 | :---: | :---: | :---: | :---: | :---: |
+| Heading σ: 0°<br>Position σ: 0 m | Heading σ: 2.5°<br>Position σ: 0 m | Heading σ: 5°<br>Position σ: 0 m | Heading σ: 2.5°<br>Position σ: 0.1 m | Heading σ: 5°<br>Position σ: 0.1 m |
 | ![Occupancy map 0](assets/mapping/map_0_mehtab_cheema.png) | ![Occupancy map 1](assets/mapping/map_1_mehtab_cheema.png) | ![Occupancy map 2](assets/mapping/map_2_mehtab_cheema.png) | ![Occupancy map 3](assets/mapping/map_3_mehtab_cheema.png) | ![Occupancy map 4](assets/mapping/map_4_mehtab_cheema.png) |
 
 ![Accelerated looping preview of occupancy grid mapping in RViz](assets/mapping/mapping_preview.gif)
