@@ -95,13 +95,15 @@ The close alignment of the red and blue trajectories illustrates reconstruction 
 | Dijkstra | Grid search ordered by accumulated path cost | Blue line: returned path |
 | RRT | A rapidly exploring random tree grows toward sampled positions and checks candidate connections against obstacles | Blue branches: explored tree. Red line: selected route. |
 
-Across the planning images, black regions are obstacles and white regions are free space. The row numbers identify the saved examples. Use these qualitative examples to inspect route geometry and the RRT exploration tree; they are not a benchmark of runtime or path length. Basic RRT routes can be jagged and vary between runs because sampling is random.
+**Start and goal markers:** Each image labels the **START with a green circle** and the **GOAL with a purple diamond**. All examples start near the upper-left corner; the goal marker identifies the other endpoint of the displayed route. The legend above each map repeats these shapes and colors.
+
+Across the planning images, black regions are obstacles and white regions are free space. The row numbers identify the saved examples. **RRT examples 1 and 2 use different goals from the corresponding A* and Dijkstra examples**, so read each image's goal marker individually. Use these qualitative examples to inspect route geometry and the RRT exploration tree; they are not a benchmark of runtime or path length. Basic RRT routes can be jagged and vary between runs because sampling is random.
 
 | Example | A* | Dijkstra | RRT |
 | :---: | :---: | :---: | :---: |
-| 0 | ![A-star result 0](assets/planning_control/astar_result_0_mehtab_cheema.png) | ![Dijkstra visited nodes 0](assets/planning_control/dijkstra_visited_0_mehtab_cheema.png) | ![RRT result 0](assets/planning_control/rrt_result_0_mehtab_cheema.png) |
-| 1 | ![A-star result 1](assets/planning_control/astar_result_1_mehtab_cheema.png) | ![Dijkstra visited nodes 1](assets/planning_control/dijkstra_visited_1_mehtab_cheema.png) | ![RRT result 1](assets/planning_control/rrt_result_1_mehtab_cheema.png) |
-| 2 | ![A-star result 2](assets/planning_control/astar_result_2_mehtab_cheema.png) | ![Dijkstra visited nodes 2](assets/planning_control/dijkstra_visited_2_mehtab_cheema.png) | ![RRT result 2](assets/planning_control/rrt_result_2_mehtab_cheema.png) |
+| 0 | ![A-star example 0 with start and goal markers](assets/planning_control/astar_result_0_mehtab_cheema.png) | ![Dijkstra example 0 with start and goal markers](assets/planning_control/dijkstra_visited_0_mehtab_cheema.png) | ![RRT example 0 with start and goal markers](assets/planning_control/rrt_result_0_mehtab_cheema.png) |
+| 1 | ![A-star example 1 with start and goal markers](assets/planning_control/astar_result_1_mehtab_cheema.png) | ![Dijkstra example 1 with start and goal markers](assets/planning_control/dijkstra_visited_1_mehtab_cheema.png) | ![RRT example 1 with start and goal markers](assets/planning_control/rrt_result_1_mehtab_cheema.png) |
+| 2 | ![A-star example 2 with start and goal markers](assets/planning_control/astar_result_2_mehtab_cheema.png) | ![Dijkstra example 2 with start and goal markers](assets/planning_control/dijkstra_visited_2_mehtab_cheema.png) | ![RRT example 2 with start and goal markers](assets/planning_control/rrt_result_2_mehtab_cheema.png) |
 
 ### LQR control: bringing two simulated curling stones together
 
