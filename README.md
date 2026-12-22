@@ -1,6 +1,6 @@
 # Mobile Robotics Showcase
 
-A visual showcase of mobile robotics projects at the **University of Toronto Mississauga**. These simulations and numerical experiments explore how a robot reacts to nearby walls, builds a map, estimates uncertain motion, and plans or controls movement.
+A visual showcase of mobile robotics projects. These simulations and numerical experiments explore how a robot reacts to nearby walls, builds a map, estimates uncertain motion, and plans or controls movement.
 
 | Project | Engineering question | Evidence shown |
 | :--- | :--- | :--- |
