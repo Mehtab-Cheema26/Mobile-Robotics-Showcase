@@ -109,6 +109,13 @@ Across the planning images, black regions are obstacles and white regions are fr
 
 **Goal:** Control two objects with planar position–velocity dynamics and friction so their separation and velocities decrease. A finite-horizon linear quadratic regulator (LQR) computes feedback gains that balance relative-position error, motion, and control effort.
 
-**How to read the plot:** The blue curve is the path of stone 1 and the orange curve is the path of stone 2. The horizontal and vertical axes are spatial coordinates `x` and `y`. Starting from different positions and velocities, the stones follow curved paths toward a shared location. The curves show their motion through the plane; time is not an axis in this plot.
+**What is happening:** Two simulated stones start apart and moving in different directions. Feedback control bends their motion so they approach one another and slow down. Their paths converge near `(10, 25)`; this is the resulting meeting location under the relative-position objective.
 
-![LQR-controlled planar trajectories of two simulated curling stones](assets/planning_control/lqr_double_integrator_xy_mehtab_cheema.png)
+| Object | Initial position `(x, y)` | Initial velocity `(vx, vy)` | Curve |
+| :--- | :--- | :--- | :--- |
+| Stone 1 | `(5, 10)` | `(10, -5)` | Blue |
+| Stone 2 | `(15, 40)` | `(-10, 5)` | Orange |
+
+**How to read the plot:** Start labels identify each stone's initial location, arrows along the colored curves show motion direction, and the meeting location is marked where the paths converge. The horizontal and vertical axes are spatial coordinates `x` and `y`; each curve traces an object's position over time. The initial velocities explain why the stones first curve outward before turning toward the shared location.
+
+![LQR trajectories with labeled starts, motion arrows, and the meeting location near 10, 25](assets/planning_control/lqr_double_integrator_xy_mehtab_cheema.png)
